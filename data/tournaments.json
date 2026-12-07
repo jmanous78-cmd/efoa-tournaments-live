@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-06T17:43:29+02:00",
+    "updated_at": "2026-12-07T21:42:55+02:00",
     "source_status": "ok",
     "errors": [],
     "sources": [
@@ -11,7 +11,7 @@
     ],
     "schema_version": 4,
     "counts": {
-      "e3": 9,
+      "e3": 6,
       "e1e2": 0,
       "eefoa": 10,
       "total": 11
@@ -146,14 +146,12 @@
       "source": "e-efoa-api"
     },
     {
-      "id": "e3-2026-w48-fb69e784b967",
+      "id": "eefoa-3802",
       "level": "E3",
-      "title": "Ε3 48ης εβδομάδας – Α΄ Ένωση",
+      "title": "Ε3 Open 48η (Α) -ΑΚΥΡΟ",
       "categories": [
-        "Α10",
         "Α12",
         "Α16",
-        "Κ10",
         "Κ12",
         "Κ16"
       ],
@@ -172,18 +170,15 @@
       "registration_deadline": "2026-11-24T15:00+02:00",
       "payment_deadline": "2026-11-25T15:00+02:00",
       "status": "confirmed",
-      "source_url": "https://efoa.gr/prokirykseis-enoseon-2026-e3-open-klp",
-      "proclamation_url": "https://drive.google.com/file/d/1vHiuIlI55-Ric99tbKd3S93jH7B2sOXO/view?usp=drive_link",
+      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
+      "proclamation_url": null,
       "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "efoa-union-page",
-      "sources": [
-        "https://e-efoa.gr/admin/tournamentsview/list"
-      ]
+      "source": "e-efoa-api"
     },
     {
-      "id": "e3-2026-w48-c1a46b1fe979",
+      "id": "eefoa-3804",
       "level": "E3",
-      "title": "Ε3 48ης εβδομάδας – Ε΄ Ένωση",
+      "title": "Ε3 Open 48η (Ε) - ΑΚΥΡΟ",
       "categories": [
         "Α12",
         "Α16",
@@ -205,24 +200,17 @@
       "registration_deadline": "2026-11-24T15:00+02:00",
       "payment_deadline": "2026-11-25T15:00+02:00",
       "status": "confirmed",
-      "source_url": "https://efoa.gr/prokirykseis-enoseon-2026-e3-open-klp",
-      "proclamation_url": "https://drive.google.com/file/d/11KQIJt7eJkrppkYTFd1iJApRYNlLqiCm/view?usp=drive_link",
+      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
+      "proclamation_url": null,
       "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "efoa-union-page",
-      "sources": [
-        "https://e-efoa.gr/admin/tournamentsview/list"
-      ]
+      "source": "e-efoa-api"
     },
     {
-      "id": "e3-2026-w48-e08f718392f1",
+      "id": "eefoa-3803",
       "level": "E3",
-      "title": "Ε3 48ης εβδομάδας – ΣΤ΄ Ένωση",
+      "title": "Ε3 Open 48η (ΣΤ) - ΑΚΥΡΟ",
       "categories": [
-        "Α10",
-        "Α12",
         "Α14",
-        "Κ10",
-        "Κ12",
         "Κ14"
       ],
       "union": "ΣΤ΄ Ένωση",
@@ -232,7 +220,7 @@
       "week": 48,
       "start": "2026-11-28",
       "end": "2026-11-29",
-      "date_precision": "proclamation",
+      "date_precision": "eefoa-start/week-end",
       "venue": "ΣΑ ΜΕΣΣΗΝΗΣ",
       "city": "",
       "lat": null,
@@ -240,13 +228,10 @@
       "registration_deadline": "2026-11-24T15:00+02:00",
       "payment_deadline": "2026-11-25T15:00+02:00",
       "status": "confirmed",
-      "source_url": "https://efoa.gr/prokirykseis-enoseon-2026-e3-open-klp",
-      "proclamation_url": "https://drive.google.com/file/d/1q5QVVZcfEvH-K0vbY78n9lZ5OnLZdgh4/view?usp=drive_link",
+      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
+      "proclamation_url": null,
       "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "efoa-union-page",
-      "sources": [
-        "https://e-efoa.gr/admin/tournamentsview/list"
-      ]
+      "source": "e-efoa-api"
     },
     {
       "id": "e3-2026-w49-8c8ab35f8ef1",
