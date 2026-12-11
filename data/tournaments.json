@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-11T00:52:45+02:00",
+    "updated_at": "2026-12-12T01:37:02+02:00",
     "source_status": "ok",
     "errors": [],
     "sources": [
@@ -13,8 +13,8 @@
     "counts": {
       "e3": 6,
       "e1e2": 0,
-      "eefoa": 10,
-      "total": 11
+      "eefoa": 8,
+      "total": 9
     },
     "eefoa_diagnostics": {
       "api": {
@@ -66,7 +66,7 @@
             "Κ18"
           ]
         },
-        "domestic_records": 10,
+        "domestic_records": 8,
         "sample_titles": [
           "Ε3 Open 50η (Ε)",
           "Ε3 Open 50η (Β)",
@@ -75,76 +75,12 @@
           "Ε3 Open 49η (Ζ)",
           "Ε3 Open 48η (Α) -ΑΚΥΡΟ",
           "Ε3 Open 48η (ΣΤ) - ΑΚΥΡΟ",
-          "Ε3 Open 48η (Ε) - ΑΚΥΡΟ",
-          "Ε3 Open 48η (ΙΑ)",
-          "Ε3 Open 48η (Θ)"
+          "Ε3 Open 48η (Ε) - ΑΚΥΡΟ"
         ]
       }
     }
   },
   "tournaments": [
-    {
-      "id": "eefoa-3800",
-      "level": "E3",
-      "title": "Ε3 Open 48η (Θ)",
-      "categories": [
-        "Α12",
-        "Α14",
-        "Α16",
-        "Κ12",
-        "Κ14",
-        "Κ16"
-      ],
-      "union": "Θ΄ Ένωση",
-      "unions": [
-        "Θ΄ Ένωση"
-      ],
-      "week": 48,
-      "start": "2026-11-27",
-      "end": "2026-11-29",
-      "date_precision": "eefoa-start/week-end",
-      "venue": "ΑΟΑ ΧΑΪΔΑΡΙΟΥ",
-      "city": "",
-      "lat": null,
-      "lon": null,
-      "registration_deadline": "2026-11-24T15:00+02:00",
-      "payment_deadline": "2026-11-25T15:00+02:00",
-      "status": "confirmed",
-      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "proclamation_url": null,
-      "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "e-efoa-api"
-    },
-    {
-      "id": "eefoa-3789",
-      "level": "E3",
-      "title": "Ε3 Open 48η (ΙΑ)",
-      "categories": [
-        "Α12",
-        "Α16",
-        "Κ12",
-        "Κ16"
-      ],
-      "union": "ΙΑ΄ Ένωση",
-      "unions": [
-        "ΙΑ΄ Ένωση"
-      ],
-      "week": 48,
-      "start": "2026-11-27",
-      "end": "2026-11-29",
-      "date_precision": "eefoa-start/week-end",
-      "venue": "ΟΑ ΓΟΥΔΗ",
-      "city": "",
-      "lat": null,
-      "lon": null,
-      "registration_deadline": "2026-11-24T15:00+02:00",
-      "payment_deadline": "2026-11-25T15:00+02:00",
-      "status": "confirmed",
-      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "proclamation_url": null,
-      "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "e-efoa-api"
-    },
     {
       "id": "eefoa-3802",
       "level": "E3",
