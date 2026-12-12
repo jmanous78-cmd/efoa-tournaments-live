@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-12T01:37:02+02:00",
+    "updated_at": "2026-12-13T00:17:00+02:00",
     "source_status": "ok",
     "errors": [],
     "sources": [
@@ -13,8 +13,8 @@
     "counts": {
       "e3": 6,
       "e1e2": 0,
-      "eefoa": 8,
-      "total": 9
+      "eefoa": 5,
+      "total": 6
     },
     "eefoa_diagnostics": {
       "api": {
@@ -66,109 +66,18 @@
             "Κ18"
           ]
         },
-        "domestic_records": 8,
+        "domestic_records": 5,
         "sample_titles": [
           "Ε3 Open 50η (Ε)",
           "Ε3 Open 50η (Β)",
           "Ε3 Open 50η (ΣΤ)",
           "Ε3 Open 49η (Ε)",
-          "Ε3 Open 49η (Ζ)",
-          "Ε3 Open 48η (Α) -ΑΚΥΡΟ",
-          "Ε3 Open 48η (ΣΤ) - ΑΚΥΡΟ",
-          "Ε3 Open 48η (Ε) - ΑΚΥΡΟ"
+          "Ε3 Open 49η (Ζ)"
         ]
       }
     }
   },
   "tournaments": [
-    {
-      "id": "eefoa-3802",
-      "level": "E3",
-      "title": "Ε3 Open 48η (Α) -ΑΚΥΡΟ",
-      "categories": [
-        "Α12",
-        "Α16",
-        "Κ12",
-        "Κ16"
-      ],
-      "union": "Α΄ Ένωση",
-      "unions": [
-        "Α΄ Ένωση"
-      ],
-      "week": 48,
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "date_precision": "eefoa-start/week-end",
-      "venue": "ΠΑΝΘΡΑΚΙΚΟΣ ΟΑ ΚΟΜΟΤΗΝΗΣ",
-      "city": "",
-      "lat": null,
-      "lon": null,
-      "registration_deadline": "2026-11-24T15:00+02:00",
-      "payment_deadline": "2026-11-25T15:00+02:00",
-      "status": "confirmed",
-      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "proclamation_url": null,
-      "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "e-efoa-api"
-    },
-    {
-      "id": "eefoa-3804",
-      "level": "E3",
-      "title": "Ε3 Open 48η (Ε) - ΑΚΥΡΟ",
-      "categories": [
-        "Α12",
-        "Α16",
-        "Κ12",
-        "Κ16"
-      ],
-      "union": "Ε΄ Ένωση",
-      "unions": [
-        "Ε΄ Ένωση"
-      ],
-      "week": 48,
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "date_precision": "eefoa-start/week-end",
-      "venue": "ΑΣ ΑΝΤΙΣΦΑΙΡΙΣΗ κ ΖΩΗ",
-      "city": "",
-      "lat": null,
-      "lon": null,
-      "registration_deadline": "2026-11-24T15:00+02:00",
-      "payment_deadline": "2026-11-25T15:00+02:00",
-      "status": "confirmed",
-      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "proclamation_url": null,
-      "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "e-efoa-api"
-    },
-    {
-      "id": "eefoa-3803",
-      "level": "E3",
-      "title": "Ε3 Open 48η (ΣΤ) - ΑΚΥΡΟ",
-      "categories": [
-        "Α14",
-        "Κ14"
-      ],
-      "union": "ΣΤ΄ Ένωση",
-      "unions": [
-        "ΣΤ΄ Ένωση"
-      ],
-      "week": 48,
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "date_precision": "eefoa-start/week-end",
-      "venue": "ΣΑ ΜΕΣΣΗΝΗΣ",
-      "city": "",
-      "lat": null,
-      "lon": null,
-      "registration_deadline": "2026-11-24T15:00+02:00",
-      "payment_deadline": "2026-11-25T15:00+02:00",
-      "status": "confirmed",
-      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "proclamation_url": null,
-      "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "e-efoa-api"
-    },
     {
       "id": "e3-2026-w49-8c8ab35f8ef1",
       "level": "E3",
