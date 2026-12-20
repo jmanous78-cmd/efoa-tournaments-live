@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-19T21:07:56+02:00",
+    "updated_at": "2026-12-20T14:25:21+02:00",
     "source_status": "ok",
     "errors": [],
     "sources": [
@@ -11,10 +11,10 @@
     ],
     "schema_version": 4,
     "counts": {
-      "e3": 0,
+      "e3": 3,
       "e1e2": 0,
-      "eefoa": 5,
-      "total": 5
+      "eefoa": 3,
+      "total": 3
     },
     "eefoa_diagnostics": {
       "api": {
@@ -66,80 +66,20 @@
             "Κ18"
           ]
         },
-        "domestic_records": 5,
+        "domestic_records": 3,
         "sample_titles": [
           "Ε3 Open 50η (Ε)",
           "Ε3 Open 50η (Β)",
-          "Ε3 Open 50η (ΣΤ)",
-          "Ε3 Open 49η (Ζ)",
-          "Ε3 Open 49η (Ε)"
+          "Ε3 Open 50η (ΣΤ)"
         ]
       }
     }
   },
   "tournaments": [
     {
-      "id": "eefoa-3826",
+      "id": "e3-2026-w50-a642fe4f0e3b",
       "level": "E3",
-      "title": "Ε3 Open 49η (Ε)",
-      "categories": [
-        "Α12",
-        "Α16",
-        "Κ12",
-        "Κ16"
-      ],
-      "union": "Ε΄ Ένωση",
-      "unions": [
-        "Ε΄ Ένωση"
-      ],
-      "week": 49,
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "date_precision": "eefoa-start/week-end",
-      "venue": "ΑΣ ΑΝΤΙΣΦΑΙΡΙΣΗ κ ΖΩΗ",
-      "city": "",
-      "lat": null,
-      "lon": null,
-      "registration_deadline": "2026-12-01T15:00+02:00",
-      "payment_deadline": "2026-12-02T15:00+02:00",
-      "status": "confirmed",
-      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "proclamation_url": null,
-      "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "e-efoa-api"
-    },
-    {
-      "id": "eefoa-3814",
-      "level": "E3",
-      "title": "Ε3 Open 49η (Ζ)",
-      "categories": [
-        "Α14",
-        "Κ14"
-      ],
-      "union": "Ζ΄ Ένωση",
-      "unions": [
-        "Ζ΄ Ένωση"
-      ],
-      "week": 49,
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "date_precision": "eefoa-start/week-end",
-      "venue": "ΓΣ ΛΙΒΥΚΟΣ ΙΕΡΑΠΕΤΡΑΣ",
-      "city": "",
-      "lat": null,
-      "lon": null,
-      "registration_deadline": "2026-12-01T15:00+02:00",
-      "payment_deadline": "2026-12-02T15:00+02:00",
-      "status": "confirmed",
-      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "proclamation_url": null,
-      "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "e-efoa-api"
-    },
-    {
-      "id": "eefoa-3827",
-      "level": "E3",
-      "title": "Ε3 Open 50η (Β)",
+      "title": "Ε3 50ης εβδομάδας – Β΄ Ένωση",
       "categories": [
         "Α14",
         "Κ14"
@@ -151,7 +91,7 @@
       "week": 50,
       "start": "2026-12-12",
       "end": "2026-12-13",
-      "date_precision": "eefoa-start/week-end",
+      "date_precision": "proclamation",
       "venue": "ΑΚΑΔ ΤΕΝ ΠΑΝΟΡΑΜΑ",
       "city": "",
       "lat": null,
@@ -159,15 +99,18 @@
       "registration_deadline": "2026-12-08T15:00+02:00",
       "payment_deadline": "2026-12-09T15:00+02:00",
       "status": "confirmed",
-      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "proclamation_url": null,
+      "source_url": "https://efoa.gr/prokirykseis-enoseon-2026-e3-open-klp",
+      "proclamation_url": "https://drive.google.com/file/d/1PPrQhCXWCo_BjUVwBoLuSVMM0yTP_MZ2/view?usp=drive_link",
       "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "e-efoa-api"
+      "source": "efoa-union-page",
+      "sources": [
+        "https://e-efoa.gr/admin/tournamentsview/list"
+      ]
     },
     {
-      "id": "eefoa-3815",
+      "id": "e3-2026-w50-c1a46b1fe979",
       "level": "E3",
-      "title": "Ε3 Open 50η (Ε)",
+      "title": "Ε3 50ης εβδομάδας – Ε΄ Ένωση",
       "categories": [
         "Α14",
         "Κ14"
@@ -187,17 +130,24 @@
       "registration_deadline": "2026-12-08T15:00+02:00",
       "payment_deadline": "2026-12-09T15:00+02:00",
       "status": "confirmed",
-      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "proclamation_url": null,
+      "source_url": "https://efoa.gr/prokirykseis-enoseon-2026-e3-open-klp",
+      "proclamation_url": "https://drive.google.com/file/d/1Y9iCmm4xOoxTdkSx8dCB4Ip__nutELGv/view?usp=drive_link",
       "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "e-efoa-api"
+      "source": "efoa-union-page",
+      "sources": [
+        "https://e-efoa.gr/admin/tournamentsview/list"
+      ]
     },
     {
-      "id": "eefoa-3829",
+      "id": "e3-2026-w50-e08f718392f1",
       "level": "E3",
-      "title": "Ε3 Open 50η (ΣΤ)",
+      "title": "Ε3 50ης εβδομάδας – ΣΤ΄ Ένωση",
       "categories": [
+        "Α10",
+        "Α12",
         "Α14",
+        "Κ10",
+        "Κ12",
         "Κ14"
       ],
       "union": "ΣΤ΄ Ένωση",
@@ -207,7 +157,7 @@
       "week": 50,
       "start": "2026-12-12",
       "end": "2026-12-13",
-      "date_precision": "eefoa-start/week-end",
+      "date_precision": "proclamation",
       "venue": "ΣΑ ΜΕΣΣΗΝΗΣ",
       "city": "",
       "lat": null,
@@ -215,10 +165,13 @@
       "registration_deadline": "2026-12-08T15:00+02:00",
       "payment_deadline": "2026-12-09T15:00+02:00",
       "status": "confirmed",
-      "source_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "proclamation_url": null,
+      "source_url": "https://efoa.gr/prokirykseis-enoseon-2026-e3-open-klp",
+      "proclamation_url": "https://drive.google.com/file/d/19mtj8rFi3Ji_u_XGfccp3wPCIFL7TZwN/view?usp=drive_link",
       "registration_url": "https://e-efoa.gr/admin/tournamentsview/list",
-      "source": "e-efoa-api"
+      "source": "efoa-union-page",
+      "sources": [
+        "https://e-efoa.gr/admin/tournamentsview/list"
+      ]
     }
   ]
 }
