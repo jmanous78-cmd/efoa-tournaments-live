@@ -1,12 +1,12 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T23:25:33+02:00",
+    "updated_at": "2027-01-01T17:00:56+02:00",
     "source_status": "error",
     "errors": [
+      "EFOA E3 page: 404 Client Error: Not Found for url: https://efoa.gr/prokirykseis-enoseon-2027-e3-open-klp",
       "e-EFOA API returned no recent domestic junior E1/E2/E3 records"
     ],
     "sources": [
-      "https://efoa.gr/prokirykseis-enoseon-2026-e3-open-klp",
       "https://efoa.gr/ta-athlemata-mas/tenis/teleutaia-nea-tennis",
       "https://efoa.gr/component/tags/tag/prokiryksi",
       "https://e-efoa.gr/admin/tournamentsview/list"
@@ -34,42 +34,10 @@
           {
             "current": "0",
             "status": 200,
-            "count": 1255
+            "count": 0
           }
         ],
-        "chosen_current": "0",
-        "category_templates": {
-          "E3": [
-            "Α12",
-            "Α14",
-            "Α16",
-            "Κ12",
-            "Κ14",
-            "Κ16"
-          ],
-          "E2": [
-            "Α12",
-            "Α14",
-            "Α16",
-            "Α18",
-            "Κ12",
-            "Κ14",
-            "Κ16",
-            "Κ18"
-          ],
-          "E1": [
-            "Α12",
-            "Α14",
-            "Α16",
-            "Α18",
-            "Κ12",
-            "Κ14",
-            "Κ16",
-            "Κ18"
-          ]
-        },
-        "domestic_records": 0,
-        "sample_titles": []
+        "chosen_current": null
       }
     }
   },
